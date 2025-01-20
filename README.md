@@ -110,7 +110,7 @@ Our pre-trained model can be downloaded from [here](https://docs.google.com/uc?e
 
 For zero-shot retrieval tasks, For the zero-shot retrieval task, you can manually modify the **retrieval.py** file.
 ```
-python retireval.py     # Fill in lines 129, 136, and 137 to suit your environment. 
+python retrieval.py     # Fill in lines 129, 136, and 137 to suit your environment. 
 ```
 ### 3. Fine-tuning
 Use the script below to perform finetuning according to desired **dataset**(AudioSet2M, AudioSet20K, VGGSound) and **mode**(multimodal, audio_only, video_only).
